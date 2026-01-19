@@ -1,0 +1,28 @@
+{
+  "name": "webdriverio9-appium-cucumber",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "wdio run wdio.conf.ts",
+    "test:app-to-web": "wdio run wdio.conf.ts --cucumberOpts.tagExpression='@app-to-web'",
+    "test:smoke": "wdio run wdio.conf.ts --cucumberOpts.tagExpression='@smoke'",
+    "test:regression": "wdio run wdio.conf.ts --cucumberOpts.tagExpression='not @app-to-web'",
+    "report": "allure generate allure-results --clean && allure open",
+    "postinstall": "cd node_modules/expect-webdriverio/lib && ln -sf src/index.js index.js"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@wdio/allure-reporter": "^9.0.0",
+    "@wdio/appium-service": "^9.0.0",
+    "@wdio/cli": "^9.0.0",
+    "@wdio/cucumber-framework": "^9.0.0",
+    "@wdio/globals": "^9.0.0",
+    "@wdio/local-runner": "^9.0.0",
+    "@wdio/spec-reporter": "^9.0.0",
+    "allure-commandline": "^2.25.0",
+    "appium": "^2.5.0",
+    "appium-uiautomator2-driver": "^3.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3",
+    "winston": "^3.11.0"
+  }
+}

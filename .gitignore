@@ -1,0 +1,12 @@
+node_modules/
+package-lock.json
+*.log
+logs/
+.DS_Store
+allure-results/
+allure-report/
+*.sh
+*.apk
+*.ipa
+.idea/
+.vscode/
